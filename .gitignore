@@ -1,0 +1,12 @@
+*.pth
+*.pt
+**/*.pth
+**/*.pt
+.DS_Store
+__pycache__/
+.pytest_cache/
+.env
+venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
